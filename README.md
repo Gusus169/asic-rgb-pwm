@@ -8,19 +8,19 @@ Tiny Tapeout is an educational project that aims to make it easier and cheaper t
 
 ## What is My Tiny Tapeout about?
 
-My ASIC is a 3-channel PWM Feeding into an RGB LED, while being fed by 3 potentiometers through an external ADC (MCP3008) using the SPI protocol.
+My ASIC is a 3-channel PWM that feeds an RGB LED, driven by 3 potentiometers through an external ADC (MCP3008) using the SPI protocol.
 
 
-## 2D view of my design
+## 2D view of my Design
 
 
-![2D View](assets/2D Silicon.png)
+![2D View](assets/2D%20Silicon.png)
 
 
+## 3D view of my Design
 
-## 3D view of my design
+![3D View](assets/3D%20Screenshort.png)
 
-![3D View](assets/3D Screenshot.png)
 
 
 View the GDS visualizer [here](https://gds-viewer.tinytapeout.com/?pdk=gf180mcuD&model=https%3A%2F%2Fgusus169.github.io%2Fasic-rgb-pwm%2F%2Ftinytapeout.oas)
@@ -28,6 +28,14 @@ View the GDS visualizer [here](https://gds-viewer.tinytapeout.com/?pdk=gf180mcuD
 
 
 
+## About my Design
+
+This is an 8-bit PWM controller design for a 1 MHz clock. Three potentiometers independently control the red, green, and blue brightness. The chip uses an external MCP3008 ADC to convert their analog voltages into 10-bit readings, which the chip receives over SPI.
+
+The chip has three separate comparators for the R, G, B outputs, all running on a shared 8-bit counter. Each comparator compares the counter value against its channel’s brightness threshold, derived from the ADC reading, to generate PWM.  
+
+
+## The experience
 
 
 
@@ -40,13 +48,3 @@ View the GDS visualizer [here](https://gds-viewer.tinytapeout.com/?pdk=gf180mcuD
 - [Learn how semiconductors work](https://tinytapeout.com/siliwiz/)
 - [Join the community](https://tinytapeout.com/discord)
 - [Build your design locally](https://www.tinytapeout.com/guides/local-hardening/)
-
-## What next?
-
-- [Submit your design to the next shuttle](https://app.tinytapeout.com/).
-- Edit [this README](README.md) and explain your design, how it works, and how to test it.
-- Share your project on your social network of choice:
-  - LinkedIn [#tinytapeout](https://www.linkedin.com/search/results/content/?keywords=%23tinytapeout) [@TinyTapeout](https://www.linkedin.com/company/100708654/)
-  - Mastodon [#tinytapeout](https://chaos.social/tags/tinytapeout) [@matthewvenn](https://chaos.social/@matthewvenn)
-  - X (formerly Twitter) [#tinytapeout](https://twitter.com/hashtag/tinytapeout) [@tinytapeout](https://twitter.com/tinytapeout)
-  - Bluesky [@tinytapeout.com](https://bsky.app/profile/tinytapeout.com)
