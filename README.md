@@ -37,14 +37,15 @@ The chip has three separate comparators for the R, G, B outputs, all running on 
 
 ## The experience
 
+I found out about this amazing opportunity through [HackClub](https://asic.hackclub.com/), where they were supporting teenagers designing their own chips and sending them to them in the form of a tiny tape-out. When I found out about the program, I was under a lot of pressure; while being a high school senior, I was balancing college applications and a rigorous schedule. On top of that, my knowlage about programming, HDL's, and ASICs was quite limited, but this opportunity was too good to be left out. 
+
+I started researching and working on my projects at night while taking care of school and extracurriculars during the day. I started off by making a small simulation in Wokiwi to learn about flip-flops, clock edges, two bit counters, and then combining gates to control the LED duty cycle. I took small steps as I was learning this stuff for the first time. I translated my two-bit design into Verilog and wrote testbenches to check its behavior. I then expanded it into an eight-bit PWM controller and eventually three RGB outputs sharing one counter. As the gate-level simulations became large and repetitive, I relied more on Verilog testbenches and waveform inspection. Later, I built a four-bit shift register to understand serial data reception before expanding it into the ten-bit receiver used for the ADC.
+
+The toughest part for me was wrapping my brain around concepts that were exponentially increasing in scale, i.e., 2 to 4 to 8 bits, while designing the chip on a time crunch. I handled that challenge by staring at the Wokiwi simulations, breaking down the logic, researching, and asking AI for explanations. The HDL Verilog felt much easier than the circuits it is used to describe.
 
 
-
-
-## Resources
-
-- [FAQ](https://tinytapeout.com/faq/)
-- [Digital design lessons](https://tinytapeout.com/digital_design/)
-- [Learn how semiconductors work](https://tinytapeout.com/siliwiz/)
-- [Join the community](https://tinytapeout.com/discord)
-- [Build your design locally](https://www.tinytapeout.com/guides/local-hardening/)
+## Heartfelt Gratitude Towards
+- [HackClub](https://hackclub.com/)
+- [ASIC by Kai Pereira & HackClub](https://asic.hackclub.com/)
+- [Kai Pereira](https://github.com/KaiPereira)
+- [Tiny Tapeout](https://tinytapeout.com/)
