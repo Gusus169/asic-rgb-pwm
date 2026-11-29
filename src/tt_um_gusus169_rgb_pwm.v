@@ -5,6 +5,10 @@
 
 `default_nettype none
 
+(* blackbox *) (* keep *)
+module singh_art ();
+endmodule
+
 module tt_um_gusus169_rgb_pwm (
     input  wire [7:0] ui_in,    // Dedicated inputs
     output wire [7:0] uo_out,   // Dedicated outputs
@@ -35,5 +39,9 @@ pot_rgb_controller controller_inst(
     .sclk(uo_out[4]),
     .mosi(uo_out[5])
 );
+
+(* keep *)
+singh_art art_inst();
+
 
 endmodule
