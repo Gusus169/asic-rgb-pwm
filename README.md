@@ -26,6 +26,12 @@ My ASIC is a 3-channel PWM that feeds an RGB LED, driven by 3 potentiometers thr
 View the GDS visualizer [here](https://gds-viewer.tinytapeout.com/?pdk=gf180mcuD&model=https%3A%2F%2Fgusus169.github.io%2Fasic-rgb-pwm%2F%2Ftinytapeout.oas)
 
 
+## Simulation Results
+
+![GTKWave simulation showing RGB PWM outputs](assets/gtkwave-rgb-pwm.png)
+
+Simulated ADC readings of 0, 512, and 1023 produce red, green, and blue PWM duty cycles of 0%, 50%, and 100%, respectively.
+
 
 
 ## About my Design
