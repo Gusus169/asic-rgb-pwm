@@ -47,3 +47,8 @@ module tb ();
   );
 
 endmodule
+
+`ifdef GL_TEST
+module singh_art ();
+endmodule
+`endif
