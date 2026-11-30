@@ -83,6 +83,8 @@ async def test_project(dut):
     assert green_on == 128, f"Green ON count: {green_on}"
     assert blue_on == 256, f"Blue ON count: {blue_on}"
 
+    await ClockCycles(dut.clk, 1024)
+
     adc_task.cancel()
 
     await ClockCycles(dut.clk, 2)
