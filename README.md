@@ -28,7 +28,7 @@ View the GDS visualizer [here](https://gds-viewer.tinytapeout.com/?pdk=gf180mcuD
 
 ## Simulation Results
 
-![GTKWave simulation showing RGB PWM outputs](assets/gtkwave-rgb-pwm.png)
+![GTKWave simulation showing RGB PWM outputs](assets/gtkwave-rgb-pwm-new.png)
 
 Simulated ADC readings of 0, 512, and 1023 produce red, green, and blue PWM duty cycles of 0%, 50%, and 100%, respectively.
 
