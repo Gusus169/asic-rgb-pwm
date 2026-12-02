@@ -34,14 +34,19 @@ GTKWave shows changing simulated ADC readings, their conversion into RGB brightn
 
 ## Physical Test on Icepi and A custom pico
 
-![Icepi Test Video](assets/icepi_test.mp4)
+
+
+
+https://github.com/user-attachments/assets/980bab50-3b79-4401-a481-2ee576aa3395
+
+
 
 > [!NOTE]
-> The video is in 2X speed. 
+> The [Test Video](assets/icepi_test.mp4) is at 2X speed. 
 
-# Whats Happening?
+# What's Happening?
 
-The FPGA runs my controller’s Verilog. It requests channels 0, 1, and 2, receives the readings from [Forge(My custom devbord)](https://github.com/Gusus169/FORGE-V1.0), and uses them to generate the red, green, and blue PWM outputs. These outputs drive the onboard FPGA LEDs and are also connected to three external pins for demonstration. In this case forge is emulating MCP3008 and rotating 3 sets of brightness values set in code; In the final board the values would be set through potentiometers, converted form analog to digital with MCP3008 and sent to the chip via SPI protocol.
+The FPGA runs my controller’s Verilog. It requests channels 0, 1, and 2, receives the readings from [Forge(My custom devbord)](https://github.com/Gusus169/FORGE-V1.0), and uses them to generate the red, green, and blue PWM outputs. These outputs drive the onboard FPGA LEDs and are also connected to three external pins for demonstration. In this case, Forge is emulating the MCP3008 and rotating 3 sets of brightness values set in code; In the final board, the values would be set through potentiometers, converted from analog to digital with the MCP3008 and sent to the chip via SPI protocol.
 
 ## About my Design
 
