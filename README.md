@@ -34,7 +34,7 @@ GTKWave shows changing simulated ADC readings, their conversion into RGB brightn
 
 ## Physical Test on Icepi and A custom pico
 
-![Icepi Test Video](assets\icepi_test.mp4)
+![Icepi Test Video](assets/icepi_test.mp4)
 
 The FPGA runs my controller’s Verilog. It requests channels 0, 1, and 2, receives the readings from [Forge(My custom devbord)](https://github.com/Gusus169/FORGE-V1.0), and uses them to generate the red, green, and blue PWM outputs. These outputs drive the onboard FPGA LEDs and are also connected to three external pins for demonstration. In this case forge is emulating MCP3008.
 
