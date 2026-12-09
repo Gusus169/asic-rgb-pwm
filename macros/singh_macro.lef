@@ -5,17 +5,17 @@ MACRO singh_art
   CLASS BLOCK ;
   ORIGIN 0 0 ;
   FOREIGN singh_art 0 0 ;
-  SIZE 94 BY 26 ;
+  SIZE 26 BY 94 ;
   SYMMETRY X Y R90 ;
   OBS
     LAYER Metal1 ;
-      RECT 0 0 94 26 ;
+      RECT 0 0 26 94 ;
     LAYER Metal2 ;
-      RECT 0 0 94 26 ;
+      RECT 0 0 26 94 ;
     LAYER Metal3 ;
-      RECT 0 0 94 26 ;
+      RECT 0 0 26 94 ;
     LAYER Metal4 ;
-      RECT 0 0 94 26 ;
+      RECT 0 0 26 94 ;
   END
 END singh_art
 END LIBRARY
