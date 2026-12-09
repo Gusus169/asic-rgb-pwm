@@ -3,7 +3,7 @@
       "instances": {
         "art_inst": {
           "location": [261, 33],
-          "orientation": "W"
+          "orientation": "N"
         }
       },
       "gds": ["dir::../macros/singh_macro.gds"],
